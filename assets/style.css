@@ -166,3 +166,5 @@ input[type=range]{padding:0;border:0;background:none;accent-color:var(--red);hei
 @media(max-width:900px){.guide{width:50px;left:4px}.guide .cmd{font-size:9px;bottom:4px;padding:4px 7px}.guide .cmd small{display:none}.guide .shut{width:20px;height:20px}}
 *{-webkit-tap-highlight-color:transparent}
 body:not(.kbd) :focus,body:not(.kbd) :focus-visible,body:not(.kbd) input:focus-visible+span{outline:none!important}
+/* Room under the footer so the robot never covers its links */
+footer{padding-bottom:110px}
